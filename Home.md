@@ -6,3 +6,6 @@ Voor haar werk leest en deelt Nicolette veel stukken tekst op o.a. de website va
 Dit project draait om het maken van een applicatie voor één persoon. Deze persoon is Nicolette. Nicolette zit in een scootmobiel en kan minder gemakkelijk gebruik maken van het web. Aan mij de taak om een applicatie te maken waarin Nicolette kan kopieren en plakken met haar stem.
 
 De applicatie moet een manier zijn waarmee Nicole met spraak en doormiddel van haar tekentablet kan navigeren, selecteren, knippen en plakken.
+
+Testen
+Teksten knippen en plakken. gaat nog niet maar wel het kopiëren en plakken van bestanden. Dit wordt gedaan door gebruik te maken van het schaartje. Navigeren met de stem is redelijk lastig. Typen wordt geheel uitgevoerd met de stem. Dragon 6 -> 16. Soms moeten er woorden aangepast worden. Scrollen is niet makkelijk voor Nicolette. Boven de knop mikt Nicolette als ze een specifieke handeling moet uitvoeren. Nicolette spreekt over haar lichaam dat het niet meewerkt. Nicolette heeft ook vaak last van spasmes en tremors. Nicolette vindt het moeilijk bestanden te knippen en te plakken. Het grootste probleem is scrollen. Scrollen is wanhoop. Ze denkt dat kopieëren en plakken wel te doen is met de spraaksoftware. Lange scroll. Nicolette kan moeilijk in een café gaan zitten en dan hele teksten gaan voorlezen. 
