@@ -17,7 +17,8 @@ Vragen:
 
 Er is een duidelijk en volledig user scenario geschreven dat antwoord geeft op de 4 w-vragen: Who? What? How? en Why?
 
-# Study situation
+### Study situation
+Bij study situation kunnen de volgende onderwerpen te pas komen:
 Gebruikersonderzoek: Het houden van interviews of enquêtes met de gebruiker om hun specifieke eisen, voorkeuren en vaardigheden te begrijpen.
 
 Taakanalyse: Het analyseren van de specifieke taken die de gebruiker moet uitvoeren met behulp van de applicatie en het identificeren van eventuele potentiële uitdagingen of obstakels.
