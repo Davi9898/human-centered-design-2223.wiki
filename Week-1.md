@@ -29,7 +29,7 @@ Iteratief ontwerp: Het verfijnen van het ontwerp op basis van feedback van de ge
 
 ### Prototype week 1
 In week 1 heb ik voor Nicolette een prototype gemaakt. Deze prototype heeft als functie dat je met je muis zelf een stuk tekst kan selecteren en vervolgens kan je op de knop drukken om het stukje in het tekstvak te plakken.
-![prototype1](https://user-images.githubusercontent.com/76910947/233592300-3748ebe1-9d57-4d41-ad88-dc62235b3899.png)
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/76910947/233596870-fe70ef25-1799-4736-943d-332b4a2c92d5.gif)
 
 
 ## Nicolette rauw opgeschreven tijdens de test
