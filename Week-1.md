@@ -46,4 +46,7 @@ het kopiëren en plakken werkt goed. De buttons zijn makkelijk te drukken. Selec
 * Geen donkere kleuren gebruiken.
 * Geen kleine letters
 * Dubbelklikken kan niet
-* Spraak is niet echt fijn in openbare ruimtes 
+* Spraak is niet echt fijn in openbare ruimtes
+
+### Debrief Feedback Koop
+Maak het niet te groot. Houd het bij het fundamentele. 
