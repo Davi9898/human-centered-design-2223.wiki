@@ -1,0 +1,2 @@
+### Tijdens week 2 zijn we weer gaan testen met Nicolette
+Ik heb deze week als functionaliteit Een manier dat de gebruiker een stukje tekst kan kopieren door middel van de webspeech API. Dus stel je zou een stukje tekst willen kopiëren dan lees je dit stukje text voor. 
