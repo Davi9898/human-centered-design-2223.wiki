@@ -1,6 +1,6 @@
 Tijdens week 3 ben ik bezig gegaan om ook echt de vier exclusive design principles toe te passen in mijn prototype en een prototype te realiseren die specifiek gemaakt is voor Nicolette. Nicolette heeft aangegeven ook heel graag te scrollen want dit is voor haar een pijnpunt. Het leek me dus mooi om een Tekst te creëeren waarbij Nicolette makkelijk kan scrollen doormiddel van een button en ook tekst kan kopiëren door middel van de webspeech API.
 
-De volgende exclusive design principles pas ik graag toe:
+### Exclusive design principles
 
 [Study situation](https://exclusive-design.vasilis.nl/principles/study-situation/)
 
@@ -17,3 +17,11 @@ Including excluded people into our design process, by seeing them as co-designer
 [Add nonsense](https://exclusive-design.vasilis.nl/principles/add-nonsense/)
 
 Designing for people with disabilities is in large part uncharted territory. Nonsense can be a useful tool to investigate the unkown. And it’s fun.
+
+Om dit voor me zelf beknopt samen te vatten kijk ik hoe ik dit voor Nicolette kan bewerkstellen:
+
+1. Study situations: Ik ga slechts voor Nicolette has specifieke situatie en benodigheden designen
+2. Ignore Conventions: Conventies(verwachte manier van handelen) zijn algemene oplossingen die niet werken voor Nicolette, dus we negeren ze
+3. Prioritize identity: Het design weergeeft de problemen van Nicolette omdat het individualistisch voor haar gemaakt is
+4. Add Nonsense: Voeg spelende elementen toe om het voor Nicolette leuker te maken.
+
