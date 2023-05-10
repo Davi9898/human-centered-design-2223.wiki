@@ -1,6 +1,7 @@
 Tijdens week 3 ben ik bezig gegaan om ook echt de vier exclusive design principles toe te passen in mijn prototype en een prototype te realiseren die specifiek gemaakt is voor Nicolette. Nicolette heeft aangegeven ook heel graag te scrollen want dit is voor haar een pijnpunt. Het leek me dus mooi om een Tekst te creëeren waarbij Nicolette makkelijk kan scrollen doormiddel van een button en ook tekst kan kopiëren door middel van de webspeech API.
 
 De volgende exclusive design principles pas ik graag toe:
+
 [Study situation](https://exclusive-design.vasilis.nl/principles/study-situation/)
 
 In order to become specialist designers for all kinds of people with all kinds of disabilities we have to study different, individual situations.
